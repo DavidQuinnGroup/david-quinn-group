@@ -27,61 +27,39 @@ export default function Navbar() {
         <div className="hidden md:flex gap-14 text-sm tracking-widest">
 
           {/* PROPERTIES */}
-          <div
-            onMouseEnter={() => setOpenMenu("properties")}
-            onMouseLeave={() => setOpenMenu(null)}
-            className="relative cursor-pointer py-2"
-          >
-            Properties
-            {openMenu === "properties" && (
-              <div className="absolute top-full left-0 bg-[#1a1a1a] p-8 space-y-4 min-w-[220px] shadow-2xl border border-white/5">
-                <Link href="/properties/featured" className="block">
-                  Featured Listings
-                </Link>
-                <Link href="/properties/search" className="block">
-                  Search (IDX)
-                </Link>
-                <Link href="/featured-areas" className="block">
-                  Featured Areas
-                </Link>
-              </div>
-            )}
-          </div>
+<div
+  onMouseEnter={() => setOpenMenu("properties")}
+  onMouseLeave={() => setOpenMenu(null)}
+  className="relative cursor-pointer py-2"
+>
+  Properties
+  {openMenu === "properties" && (
+    <div className="absolute top-full left-0 bg-[#1a1a1a] p-8 space-y-4 min-w-[220px] shadow-2xl border border-white/5">
+      <Link href="/properties" className="block">
+        View Properties
+      </Link>
+    </div>
+  )}
+</div>
 
-          {/* BUY & SELL */}
-          <div
-            onMouseEnter={() => setOpenMenu("buy-sell")}
-            onMouseLeave={() => setOpenMenu(null)}
-            className="relative cursor-pointer py-2"
-          >
-            Buy & Sell
-            {openMenu === "buy-sell" && (
-              <div className="absolute top-full left-0 bg-[#1a1a1a] p-8 space-y-4 min-w-[260px] shadow-2xl border border-white/5">
-                <Link href="/sellers" className="block">
-                  Sellers Hub
-                </Link>
-                <Link href="/sellers/home-value" className="block">
-                  What's My Home Worth
-                </Link>
-                <Link href="/sellers/guide" className="block">
-                  Seller’s Guide
-                </Link>
-                <hr className="border-gray-700" />
-                <Link href="/buyers/first-time" className="block">
-                  First-Time Buyers
-                </Link>
-                <Link href="/buyers/guide" className="block">
-                  Buyer’s Guide
-                </Link>
-                <Link href="/buyers/mortgage-calculator" className="block">
-                  Mortgage Calculator
-                </Link>
-                <Link href="/buyers/lenders" className="block">
-                  Featured Lenders
-                </Link>
-              </div>
-            )}
-          </div>
+{/* BUY & SELL */}
+<div
+  onMouseEnter={() => setOpenMenu("buy-sell")}
+  onMouseLeave={() => setOpenMenu(null)}
+  className="relative cursor-pointer py-2"
+>
+  Buy & Sell
+  {openMenu === "buy-sell" && (
+    <div className="absolute top-full left-0 bg-[#1a1a1a] p-8 space-y-4 min-w-[260px] shadow-2xl border border-white/5">
+      <Link href="/sellers-hub" className="block">
+        Sellers Hub
+      </Link>
+      <Link href="/home-value" className="block">
+        What's My Home Worth
+      </Link>
+    </div>
+  )}
+</div>
 
           {/* ABOUT */}
           <div
